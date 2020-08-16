@@ -4,6 +4,6 @@
 2. Fred 59 - "SPACE DEMO" - spacebar triggers an audio sample, this uses an uncommon approach involving toggling the Sync bit, which requires an accurate emulation
    * NEED TEST CASE SCRIPT FOR SIMCOUPE
 
-3. Bug report in sync/amplitude behaviour reported by Anton Javorcek which gave rise to commit 63f9ce60 - does anyone have details/repro?  It's likely that the current 'fix' for #3 broke the behaviour for #2, and #2 is clearly testable, and has been re-fixed, so it's hard to know if #3 is fixed or broken..?
+3. Bug report in sync/amplitude behaviour reported by Anton Javorcek - see thread https://www.facebook.com/groups/20486797963/?post_id=10157255453867964 - which gave rise to commit 63f9ce60 .  The fix for this caused some subsequent issues (including https://www.facebook.com/groups/20486797963/?post_id=10158468357627964 ) as well as breaking #2 .  We need a clearly tested example.
    * NEED TEST CASE SCRIPT FOR SIMCOUPE
 
