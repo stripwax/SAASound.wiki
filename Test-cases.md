@@ -13,9 +13,10 @@ Note: test cases are maintained in the Tests top-level folder : https://github.c
 | synctest 2 | A second test case for the "sync test" repro |
 | EvnExt_clk | Validating a confirmation that SAA1099 requires the address (24 or 25) to be written to the Address register in order to trigger the 'external' clocking of envelope registers.  In other words, the trigger for external clocking for ENV0 is to write 24d to the address register, and the trigger for external clocking for ENV1 is to write 25d to the address register.  Documentation has been sparse on this point; just writing 'any thing' to the address register is not sufficient- a register match is required. |
 | EnvExt_imm | Additional confirmation for 'immediate' changes to ENV0/ENV1 registers.  Specifically, switching 3bit/4bit env resolution while envelope is enabled. Behaviour confirmed. |
-| EnvExt_34b | (description) |
-| EnvExt_lat | (description) |
-| EnvExt_la2 | (description) |
+| EnvExt_34b | Additional cases for behaviours when toggling 3bit/4bit env while envelope is enabled. Behaviour confirmed. |
+| EnvExt_lat | Test cases for 'latch' behaviours in the envelope generator registers, combined with "ext" clock feature. Illustrates differences between deferred and immediate behaviours |
+| EnvExt_la2 | More 'latch' behaviours |
+| EnvExt_la3 | Even more env generator buffering behaviours - deferred and/or immediate changes to waveform according to the datasheet "point (3)" and "point (4)" logic |
 | BLINKsampl | Replica of the 3-bit DAC mode as used by Edwin Blink's sample demos for SAM Coupé . Use this to validate 3-bit DAC mode behaviours |
 | Anton1     | Discovery of a mistake in the Pulse Density Modulation tables, replicated initially via emulator only then on-chip . Details in various comments in this original thread: https://www.facebook.com/share/v/1G8o557JkR/ |
 
