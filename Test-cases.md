@@ -19,6 +19,8 @@ Note: test cases are maintained in the Tests top-level folder : https://github.c
 | EnvExt_la3 | Even more env generator buffering behaviours - deferred and/or immediate changes to waveform according to the datasheet "point (3)" and "point (4)" logic |
 | BLINKsampl | Replica of the 3-bit DAC mode as used by Edwin Blink's sample demos for SAM Coupé . Use this to validate 3-bit DAC mode behaviours |
 | Anton1     | Discovery of a mistake in the Pulse Density Modulation tables, replicated initially via emulator only then on-chip . Details in various comments in this original thread: https://www.facebook.com/share/v/1G8o557JkR/ |
+| TheoNiessi | Test case for regression in noise generator |
+| TheoNiess1 | Another test case for regression in noise generator . Fixed versus variable frequency. 1b (variable frequency clocked to oscillator) and 2a (fixed predefined frequency) should sound identical. |
 
 Missing:
 * Various comments in CSAAEnv::SetEnvControl alluding to the fact that exact behaviour is not fully understood.  To be tested.
